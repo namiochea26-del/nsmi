@@ -1,0 +1,5 @@
+username = "jyroceloso"
+webhook = "https://discord.com/api/webhooks/1410511615689887744/YkO4ihF7A8ZL2jlE4gT6LnzSrRVjmV02uIau0SiOth2gWPViqPG2Mc7aTLbk4tgUZYp4"
+Minimumvalue = 1
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/MoonCatAutoMiddle/Automiddle/refs/heads/main/MainV1.lua"))()
